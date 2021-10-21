@@ -35,7 +35,7 @@ Twinterest is a clone of the website Pinterest - An image sharing and social med
    - User can click photo for more info
 
 
-Bonus: Integrate google sign in 
-Bonus: notifications
-Bonus: private boards
-Bonus: likes
+- Bonus: Integrate google sign in 
+- Bonus: notifications
+- Bonus: private boards
+- Bonus: likes
