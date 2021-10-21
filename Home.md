@@ -1,4 +1,9 @@
 # Pinterest Clone Design Docs
+
+Twinterest is a clone of the website Pinterest - An image sharing and social media service. The service allows users to "pin" photos to boards and view an endless stream of photos that are personalized based on their previous boards and pins
+
+- this is where my link will go - 
+
 ***
 
 * [MVP List](https://github.com/maisiejillbt/pinterest_clone/wiki/MVP-List)
