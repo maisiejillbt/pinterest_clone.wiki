@@ -52,29 +52,11 @@
 | `board_id`    | integer   | not null, indexed, unique |
 | `created_at`  | datetime  | not null                  |
 | `updated_at`  | datetime  | not null                  |
-| `created_at`  | datetime  | not null                  |
-| `updated_at`  | datetime  | not null                  |
 
 This is a joins Table 
 
 - Index on `pin_id`
 - Index on [:board_id, :pin_id], unique: true
-
-# `saves` 
-
-| Column Name | Data Type |          Details          |
-|:-----------:|:---------:|:-------------------------:|
-| `id`          | integer   | not null, primary key     |
-| `pin_id`      | integer   | not null, indexed         |
-| `user_id`     | integer   | not null, indexed, unique |
-| `created_at`  | datetime  | not null                  |
-| `updated_at`  | datetime  | not null                  |
-| `created_at`  | datetime  | not null                  |
-
-This is a joins Table 
-
-- Index on `pin_id`
-- Index on [:user_id, :pin_id], unique: true
 
 # `follows`
 
@@ -85,6 +67,8 @@ This is a joins Table
 | `followed_id` | integer   | not null, indexed, foreign key |
 | `created_at`  | timestamp | not null                       |
 | `updated_at`  | timestamp | not null                       |
+
+This is a joins table
 
 - Index on `follower_id`
 - Index on `followed_id`
