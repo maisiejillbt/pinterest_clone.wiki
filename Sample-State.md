@@ -1,4 +1,4 @@
-{
+`{
     entities: {
         users: {
             1: {
@@ -43,11 +43,11 @@
         pins: ["Title cannot be blank"],
         boards: ["Title cannot be blank"]
 
-    },
+    },  
     session: { 
         currentUserId: 1
     },
     ui: {
         modal: "login"
     }
-}
+}`
