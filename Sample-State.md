@@ -1,6 +1,8 @@
-#Sample State
+# 
+***
+Sample State
 
-``{
+ ``{
     entities: {
         users: {
             1: {
@@ -44,7 +46,6 @@
         session: ["Invalid username or password"],
         pins: ["Title cannot be blank"],
         boards: ["Title cannot be blank"]
-
     },  
     session: { 
         currentUserId: 1
@@ -52,4 +53,4 @@
     ui: {
         modal: "login"
     }
-}``
+ }``
