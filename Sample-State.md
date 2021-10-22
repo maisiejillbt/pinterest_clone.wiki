@@ -1,4 +1,4 @@
-`{
+``{
     entities: {
         users: {
             1: {
@@ -50,4 +50,4 @@
     ui: {
         modal: "login"
     }
-}`
+}``
