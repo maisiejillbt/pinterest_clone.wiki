@@ -2,7 +2,7 @@
 ***
 Sample State
 
- ``{
+ {
     entities: {
         users: {
             1: {
@@ -53,4 +53,4 @@ Sample State
     ui: {
         modal: "login"
     }
- }``
+ }
