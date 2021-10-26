@@ -3,7 +3,7 @@
 - `Root`
     - `App`
 
-## **`/`** (Not logged in) 
+### **`/`** (Not logged in) 
 - `NavHeader` 
     - `InterestLogo`
     - `NotLoggedInContent` (not really tied to this name)
@@ -11,9 +11,8 @@
         - `Login`
         - `SignUp`
     - `SplashPage`
-
  
-## **`/`** (Logged in)
+### **`/`** (Logged in)
 - `NavHeader` 
     - `InterestLogo`
     - `LoggedInContent` (not really tied to this name)
@@ -35,7 +34,7 @@
 - `CreatePin` (Floating button) link to **/newPin**
 - `Help` (floating button) link to **/help** (this will contain info about this project)
 
-## **`/:userId/saved`** (Logged in)
+### **`/:userId/saved`** (Logged in)
 
 - `NavHeader` 
     - InterestLogo
@@ -57,7 +56,7 @@
     - `AllPins`
     - `BoardDisplay` link to **`/:userId/:board-name`**
 
-## **`/:userId/settings`** (Logged in)
+### **`/:userId/settings`** (Logged in)
 
 - `NavHeader` 
     - InterestLogo
@@ -69,7 +68,7 @@
         -`EditAccountForm`
     - Notifications (Link to notifications if I get there, this is a bonus feature)
 
-## **`/pin-builder`** (Logged in)
+### **`/pin-builder`** (Logged in)
 - `NavHeader` 
     - InterestLogo
     - `LoggedInContent` (not really tied to this name)
@@ -77,5 +76,11 @@
     - `BoardSelectorDropdown`
     - `DDPhoto`
     - `PinText`
+
+### `Modals`
+- `Login`
+- `SignUp`
+- `CreateBoard`
+
 
 
