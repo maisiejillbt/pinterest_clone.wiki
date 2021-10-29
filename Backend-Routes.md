@@ -4,23 +4,24 @@
 # API Endpoints
 
 ## `users`
-- `GET /api/users/:id` - Gets specified users profile info
-- `PATCH /api/users/:id` - Edit a specified user's profile
+- `GET /api/users/:user_id` - Gets specified users profile info
+- `PATCH /api/users/:user_id` - Edit a specified user's profile
 - `POST /api/users` - Create a new user
-- `DELETE /api/users/:id` - Delete a user
+- `DELETE /api/users/:user_id` - Delete a user
 
 ## `boards`
-- `GET /api/users/:id/boards` - Get all of one users boards
-- `GET /api/boards/:id` - Get a specified board
+- `GET /api/users/:user_id/boards` - Get all of one users boards
+- `GET /api/boards/:board_id` - Get a specified board
 - `POST /api/boards` - Create a new board
-- `PATCH /api/boards/:id` - Edit a board
-- `DELETE /api/boards/:id` - Delete a board
+- `PATCH /api/boards/:board_id` - Edit a board
+- `DELETE /api/boards/:board_id` - Delete a board
 
 ## `pins`
-- `GET /api/pins/:id` - Get specified pin
+- `GET /api/users/:user_id/boards/pins` - Get all of one users pins
+- `GET /api/pins/:pin_id` - Get specified pin
 - `POST /api/pins` - Create a new pin
-- `PATCH /api/pins/:id` - Edit a pin 
-- `DELETE /api/pins/:id` - Delete a pin
+- `PATCH /api/pins/:pin_id` - Edit a pin 
+- `DELETE /api/pins/:pin_id` - Delete a pin
 
 ## `pin_boards`
 - `POST /api/pin_boards` - Creates a join between pin & board (aka a save)
