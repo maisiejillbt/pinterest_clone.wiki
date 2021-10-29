@@ -1,6 +1,6 @@
 # `users`
 
-| **Column Name**     | **Data Type** | **Details**                   |
+| **Column Name**     | **Data Type** | **Details**       |
 |-----------------|-----------|---------------------------|
 | `id`              | integer   | not null, primary key     |
 | `email`           | string    | not null, indexed, unique |
@@ -20,7 +20,7 @@
 
 # `pins`
 
-| Column Name | Data Type |             Details            |
+|**Column Name**|**Data Type**|         **Details**         |
 |:-----------:|:---------:|:------------------------------:|
 | `id`          | integer   | not null, primary key          |
 | `title`       | string    | not null                       |
@@ -34,7 +34,7 @@
 
 # `boards`
 
-| Column Name | Data Type |             Details            |
+| **Column Name** | **Data Type** |             **Details**           |
 |:-----------:|:---------:|:------------------------------:|
 | `id`         | integer   | not null, primary key          |
 | `name`        | string    | not null                       |
@@ -49,7 +49,7 @@
 
 # `pin_boards` 
 
-| Column Name | Data Type |          Details          |
+| **Column Name** | **Data Type** |   **Details**   |
 |:-----------:|:---------:|:-------------------------:|
 | `id`          | integer   | not null, primary key     |
 | `pin_id`      | integer   | not null, indexed         |
@@ -64,7 +64,7 @@ This is a joins Table
 
 # `follows`
 
-| Column Name | Data Type |             Details            |
+|**Column Name**|**Data Type**|        **Details**         |
 |:-----------:|:---------:|:------------------------------:|
 | `id`          | integer   | not null, primary key          |
 | `follower_id` | integer   | not null, indexed, foreign key |
