@@ -5,8 +5,8 @@
 | `id`              | integer   | not null, primary key     |
 | `email`           | string    | not null, indexed, unique |
 | `age`             | integer   | not null                  |
-| `name`            | string    | not null, indexed         |
-| `username`        | string    | not null, indexed, unique |
+| `name`            | string    | indexed                   |
+| `username`        | string    | indexed, unique           |
 | `bio`             | text      |                           |
 | `pronouns`        | string    |                           |
 | `password_digest` | string    | not null                  |
