@@ -1,4 +1,4 @@
-# `users`
+# **`users`**
 
 | **Column Name**     | **Data Type** | **Details**       |
 |-------------------|-----------|---------------------------|
@@ -18,7 +18,7 @@
 - index on `username`
 - index on `session_token`, unique: true
 
-# `pins`
+# **`pins`**
 
 |**Column Name**|**Data Type**|         **Details**         |
 |:-----------:|:---------:|:------------------------------:|
@@ -32,7 +32,7 @@
 - index on `user_id`
 - `userId` references `user` 
 
-# `boards`
+# **`boards`**
 
 | **Column Name** | **Data Type** |             **Details**           |
 |:-----------:|:---------:|:------------------------------:|
@@ -47,7 +47,7 @@
 - Index on `user_id`
 - `user_id` references `users`
 
-# `pin_boards` 
+# **`pin_boards`** 
 
 | **Column Name** | **Data Type** |   **Details**   |
 |:-----------:|:---------:|:-------------------------:|
@@ -62,7 +62,7 @@ This is a joins Table
 - Index on `pin_id`
 - Index on [:board_id, :pin_id], unique: true
 
-# `follows`
+# **`follows`**
 
 |**Column Name**|**Data Type**|        **Details**         |
 |:-----------:|:---------:|:------------------------------:|
